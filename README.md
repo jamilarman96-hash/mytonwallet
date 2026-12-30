@@ -1,4 +1,4 @@
-# **My Wallet** · [mywallet.io](https://mywallet.io)
+ja# **My Wallet** · [mywallet.io](https://mywallet.io)
 
 **All you need to enjoy crypto.** A safe, self-custodial **multichain wallet** for 19 networks, including [**Bitcoin**](https://bitcoin.org/), [**Ethereum**](https://ethereum.org/), [**Solana**](https://solana.com/), [**Hyperliquid**](https://hyperliquid.xyz/), [**TON**](https://ton.org), [**TRON**](https://trondao.org/), [**Base**](https://base.org/), and more — native mobile (iOS & Android), desktop, web, and **Telegram Mini App**. One account, any device.
 
